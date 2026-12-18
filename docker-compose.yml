@@ -1,0 +1,24 @@
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: thelook_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: thelook_source
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d
+      - ./data:/data:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d thelook_source"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:
