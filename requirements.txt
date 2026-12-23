@@ -5,3 +5,4 @@ boto3
 pyarrow
 logging
 dotenv
+dbt-snowflake==1.12.1

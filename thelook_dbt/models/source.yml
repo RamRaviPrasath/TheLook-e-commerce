@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: raw
+    database: THELOOK_DB
+    schema: RAW
+
+    tables:
+      - name: users
+      - name: orders
+      - name: order_items
+      - name: products
+      - name: inventory_items
+      - name: distribution_centers

@@ -1,0 +1,161 @@
+[0m08:38:25.259228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B0778AA900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B075494E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07A2CF890>]}
+
+
+============================== 08:38:25.262854 | b116e6da-889e-42e4-9f4b-a06e1ec84680 ==============================
+[0m08:38:25.262854 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m08:38:25.263440 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Ramprasath\\.dbt', 'invocation_command': 'dbt init thelook_dbt', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m08:38:25.263884 [debug] [MainThread]: Tracking: tracking
+[0m08:38:25.282887 [debug] [MainThread]: Starter project path: C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\.venv\Lib\site-packages\dbt\include\starter_project
+[0m08:38:25.298795 [info ] [MainThread]: Setting up your profile.
+[0m08:38:32.035479 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m08:38:32.035857 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m08:38:32.036086 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m08:41:30.273884 [info ] [MainThread]: Profile thelook_dbt written to C:\Users\Ramprasath\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m08:41:30.279764 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m08:41:30.280936 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m08:41:30.281280 [info ] [MainThread]: python version: 3.14.3
+[0m08:41:30.281693 [info ] [MainThread]: python path: C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\.venv\Scripts\python.exe
+[0m08:41:30.282547 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m08:41:30.354525 [info ] [MainThread]: Using profiles dir at C:\Users\Ramprasath\.dbt
+[0m08:41:30.355101 [info ] [MainThread]: Using profiles.yml file at C:\Users\Ramprasath\.dbt\profiles.yml
+[0m08:41:30.355449 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\thelook_dbt\dbt_project.yml
+[0m08:41:30.356799 [info ] [MainThread]: adapter type: snowflake
+[0m08:41:30.357292 [info ] [MainThread]: adapter version: 1.12.1
+[0m08:41:30.438675 [info ] [MainThread]: Configuration:
+[0m08:41:30.439260 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m08:41:30.439650 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m08:41:30.439916 [info ] [MainThread]: Required dependencies:
+[0m08:41:30.440166 [debug] [MainThread]: Executing "git --help"
+[0m08:41:30.472990 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m08:41:30.473438 [debug] [MainThread]: STDERR: "b''"
+[0m08:41:30.473764 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m08:41:30.474171 [info ] [MainThread]: Connection:
+[0m08:41:30.474472 [info ] [MainThread]:   account: PBXOPCH-KT20617
+[0m08:41:30.474713 [info ] [MainThread]:   user: RAMPRASATH
+[0m08:41:30.474936 [info ] [MainThread]:   database: THELOOK_DB
+[0m08:41:30.475164 [info ] [MainThread]:   warehouse: COMPUTE_WH
+[0m08:41:30.475379 [info ] [MainThread]:   role: ACCOUNTADMIN
+[0m08:41:30.475587 [info ] [MainThread]:   schema: RAW
+[0m08:41:30.475793 [info ] [MainThread]:   authenticator: None
+[0m08:41:30.476074 [info ] [MainThread]:   oauth_client_id: None
+[0m08:41:30.476364 [info ] [MainThread]:   query_tag: None
+[0m08:41:30.476583 [info ] [MainThread]:   client_session_keep_alive: False
+[0m08:41:30.476786 [info ] [MainThread]:   host: None
+[0m08:41:30.476984 [info ] [MainThread]:   port: None
+[0m08:41:30.477194 [info ] [MainThread]:   proxy_host: None
+[0m08:41:30.477397 [info ] [MainThread]:   proxy_port: None
+[0m08:41:30.477595 [info ] [MainThread]:   protocol: None
+[0m08:41:30.477792 [info ] [MainThread]:   connect_retries: 1
+[0m08:41:30.477989 [info ] [MainThread]:   connect_timeout: None
+[0m08:41:30.478183 [info ] [MainThread]:   retry_on_database_errors: False
+[0m08:41:30.478395 [info ] [MainThread]:   retry_all: False
+[0m08:41:30.478596 [info ] [MainThread]:   insecure_mode: False
+[0m08:41:30.478874 [info ] [MainThread]:   reuse_connections: True
+[0m08:41:30.479197 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m08:41:30.479523 [info ] [MainThread]:   workload_identity_provider: None
+[0m08:41:30.479815 [info ] [MainThread]:   workload_identity_entra_resource: None
+[0m08:41:30.480089 [info ] [MainThread]:   platform_detection_timeout_seconds: 0.0
+[0m08:41:30.480552 [info ] [MainThread]: Registered adapter: snowflake=1.12.1
+[0m08:41:31.012145 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m08:41:31.014392 [debug] [MainThread]: Using snowflake connection "debug"
+[0m08:41:31.014655 [debug] [MainThread]: On debug: select 1 as id
+[0m08:41:31.014880 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m08:41:31.973923 [debug] [MainThread]: SQL status: SUCCESS 1 in 0.959 seconds
+[0m08:41:31.974667 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m08:41:31.975030 [info ] [MainThread]: [32mAll checks passed![0m
+[0m08:41:31.975374 [info ] [MainThread]: Your new dbt project "thelook_dbt" was created!
+Initialized new project in C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\thelook_dbt\thelook_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m08:41:31.976217 [debug] [MainThread]: Command `dbt init` succeeded at 08:41:31.976126 after 187.00 seconds
+[0m08:41:31.976443 [debug] [MainThread]: Connection 'debug' was left open.
+[0m08:41:31.976633 [debug] [MainThread]: On debug: Close
+[0m08:41:32.147434 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B07A354770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B025D015B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B024C49040>]}
+[0m08:41:32.148198 [debug] [MainThread]: Flushing usage events
+[0m08:41:33.489573 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:45:48.658204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D37E96A900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D37C550E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D30144F890>]}
+
+
+============================== 08:45:48.662510 | 50ec068c-f6e7-4a4a-aa47-6c309993025e ==============================
+[0m08:45:48.662510 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m08:45:48.663134 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Ramprasath\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'logs'}
+[0m08:45:48.663433 [debug] [MainThread]: Tracking: tracking
+[0m08:45:48.685918 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m08:45:48.686423 [info ] [MainThread]: python version: 3.14.3
+[0m08:45:48.686798 [info ] [MainThread]: python path: C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\.venv\Scripts\python.exe
+[0m08:45:48.687131 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m08:45:53.592981 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m08:45:53.593384 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m08:45:53.593629 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m08:45:56.796312 [info ] [MainThread]: Using profiles dir at C:\Users\Ramprasath\.dbt
+[0m08:45:56.796856 [info ] [MainThread]: Using profiles.yml file at C:\Users\Ramprasath\.dbt\profiles.yml
+[0m08:45:56.797177 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\dbt_project.yml
+[0m08:45:56.797465 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m08:45:56.798213 [debug] [MainThread]: Command `dbt debug` failed at 08:45:56.798125 after 8.43 seconds
+[0m08:45:56.798475 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32BB24770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32B883410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001D32B8EF680>]}
+[0m08:45:56.798740 [debug] [MainThread]: Flushing usage events
+[0m08:45:58.134225 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m08:46:59.366015 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002553023A900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002552DE44CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025532C63890>]}
+
+
+============================== 08:46:59.370066 | b124689f-18a3-4fd8-9bf5-c9dba18f1260 ==============================
+[0m08:46:59.370066 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m08:46:59.370608 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Ramprasath\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m08:46:59.370871 [debug] [MainThread]: Tracking: tracking
+[0m08:46:59.391101 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m08:46:59.391485 [info ] [MainThread]: python version: 3.14.3
+[0m08:46:59.391788 [info ] [MainThread]: python path: C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\.venv\Scripts\python.exe
+[0m08:46:59.392021 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m08:47:00.684249 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m08:47:00.684620 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m08:47:00.684848 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m08:47:00.781229 [info ] [MainThread]: Using profiles dir at C:\Users\Ramprasath\.dbt
+[0m08:47:00.781731 [info ] [MainThread]: Using profiles.yml file at C:\Users\Ramprasath\.dbt\profiles.yml
+[0m08:47:00.782132 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\dbt_project.yml
+[0m08:47:00.782436 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m08:47:00.783193 [debug] [MainThread]: Command `dbt debug` failed at 08:47:00.783107 after 1.60 seconds
+[0m08:47:00.783440 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002555D1C4770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002555CF37410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002555CF9B680>]}
+[0m08:47:00.783740 [debug] [MainThread]: Flushing usage events
+[0m08:47:02.088235 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m06:32:23.241396 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002205F9CA900>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002205D5B4E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220623F3890>]}
+
+
+============================== 06:32:23.246484 | 99108963-fb3d-47a9-b7ed-0c6ef050d3f6 ==============================
+[0m06:32:23.246484 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m06:32:23.247348 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Ramprasath\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'logs'}
+[0m06:32:23.247647 [debug] [MainThread]: Tracking: tracking
+[0m06:32:23.299183 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m06:32:23.299593 [info ] [MainThread]: python version: 3.14.3
+[0m06:32:23.299881 [info ] [MainThread]: python path: C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\.venv\Scripts\python.exe
+[0m06:32:23.300145 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m06:32:27.199073 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m06:32:27.199491 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m06:32:27.199763 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m06:32:28.333499 [info ] [MainThread]: Using profiles dir at C:\Users\Ramprasath\.dbt
+[0m06:32:28.334217 [info ] [MainThread]: Using profiles.yml file at C:\Users\Ramprasath\.dbt\profiles.yml
+[0m06:32:28.334772 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Ramprasath\Documents\_Ramprasath\DataEngineer\_portfolio\Project 4 TheLook-e-Commerce\TheLook-e-commerce\dbt_project.yml
+[0m06:32:28.335280 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+Internal Error
+  Profile should not be None if loading profile completed
+[0m06:32:28.336306 [debug] [MainThread]: Command `dbt debug` failed at 06:32:28.336204 after 5.24 seconds
+[0m06:32:28.336594 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002200DEB4770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002200DC27410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002200DC8B680>]}
+[0m06:32:28.336889 [debug] [MainThread]: Flushing usage events
+[0m06:32:31.050787 [debug] [MainThread]: An error was encountered while trying to flush usage events
