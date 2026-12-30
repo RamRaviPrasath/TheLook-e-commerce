@@ -1,0 +1,13 @@
+-- S3 storage integration. Replace the IAM role ARN placeholder with your own.
+
+CREATE STORAGE INTEGRATION IF NOT EXISTS THELOOK_S3_INTEGRATION
+    TYPE = EXTERNAL_STAGE
+    STORAGE_PROVIDER = S3
+    ENABLED = TRUE
+    STORAGE_AWS_ROLE_ARN = '<YOUR_AWS_IAM_ROLE_ARN>'
+    STORAGE_ALLOWED_LOCATIONS = (
+        's3://thelook-ecommerce-data-lake/raw/'
+    );
+
+-- Use STORAGE_AWS_IAM_USER_ARN and STORAGE_AWS_EXTERNAL_ID in the IAM role trust policy.
+DESC INTEGRATION THELOOK_S3_INTEGRATION;
